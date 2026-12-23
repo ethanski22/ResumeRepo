@@ -13,15 +13,15 @@ resource names, ticket numbers or internal links. See "Scope and omissions" at t
 
 | Period | Role / team | Focus |
 | --- | --- | --- |
-| Aug – Dec 2025 | Software Developer Co-op, F1 order services | Backend services, RKE2 migration, observability, API gateway |
+| Aug – Dec 2025 | Software Developer Co-op, StoreF1 order services | Backend services, RKE2 migration, observability, API gateway |
 | May – Aug 2026 | Software Engineer Co-op, Loki (order promising) | First data pipeline on an existing Databricks workspace |
-| Sept – Dec 2026 | Software Engineer Co-op, Loki + Decepticons | Built Decepticons' Databricks workspaces from scratch and its pipeline; documentation and handover for both teams |
+| Sept – Dec 2026 | Software Engineer Co-op, Loki + Decepticons (scheduling and capicity) | Built Decepticons' Databricks workspaces from scratch and its pipeline; documentation and handover for both teams |
 
 ---
 
 ## Co-op 1 — Backend and platform engineering (Aug – Dec 2025)
 
-Worked on the F1 group of order-fulfillment microservices — the Instacart integration (ICA and
+Worked on the StoreF1 team of order-fulfillment microservices — the Instacart integration (ICA and
 the ICC callback), Courier, Barcode, MODFS and refunds. Java / Spring Boot, containerized,
 deployed to Kubernetes through Harness.
 
@@ -297,7 +297,7 @@ object and application identifiers; hostnames and internal URLs; resource, catal
 principal, group and vault names; ticket keys, repository names and internal documentation
 links. Volume figures are rounded.
 
-Team and platform codenames (Loki, Decepticons, DESP, DIEM, F1 and the service names) are kept
+Team and platform codenames (Loki, Decepticons, DESP, DIEM, StoreF1 and the service names) are kept
 on purpose, as memory anchors. They identify *what* I worked on, not how anything is configured
 or how to reach it. Strip them if this is ever shared outside a conversation where that context
 already exists.
