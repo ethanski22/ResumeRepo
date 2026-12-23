@@ -1,0 +1,186 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Ethan Skowronski} \\ \vspace{1pt}
+    \small (216) 470-9121 $|$ \href{mailto:skowroej@mail.uc.edu}{\underline{skowroej@mail.uc.edu}} $|$
+    \href{https://github.com/ethanski22}{\underline{github.com/ethanski22}} $|$
+    \href{https://www.linkedin.com/in/ethan-skowronski}{\underline{linkedin.com/in/ethan-skowronski}} $|$
+    \href{https://ethanskowronski.com}{\underline{ethanskowronski.com}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Cincinnati}{Cincinnati, OH}
+      {B.S. Computer Science \& M.Eng. Artificial Intelligence (ACCEND 4+1); Dean's List}{2022 -- 2027}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Kroger Co.}{Blue Ash, OH}
+      {Software Engineer Co-op}{May 2026 - Dec. 2026}
+      \resumeItemListStart
+        \resumeItem{Driving Azure Databricks pipeline development across two teams concurrently, translating each team's distinct data domain into production-grade models}
+        \resumeItem{Provisioned a team's stage and production Azure Databricks workspaces from nothing using Terraform and GitHub Actions OIDC pipelines, covering VNet-injected networking, ADLS Gen2 storage, clusters, and serverless SQL warehouses}
+        \resumeItem{Built the governance layer for those workspaces: Unity Catalog metastore assignment, external locations and storage credentials, group-based grants, federated service principals, and Key Vault-backed secret scopes that keep credentials out of all job code}
+        \resumeItem{Architecting a medallion-architecture (bronze/silver/gold) data pipeline on Azure Databricks with IaC (DAB) across four isolated workspaces}
+        \resumeItem{Engineering event-driven ingestion of $\sim$2.4M order events/day (200K per run) from Event Hubs/Kafka into bronze via checkpointed structured streaming, with half-open watermark windows enabling idempotent reprocessing, backfills, and zero-gap bootstrapping}
+        \resumeItem{Optimizing Delta tables with liquid clustering and consolidated retention jobs, managing multi-environment deployments with OAuth M2M auth and RBAC-gated production releases, and authoring the Confluence runbooks both teams now onboard from}
+      \resumeItemListEnd
+
+      \resumeSubSubheading
+        {Software Developer Co-op}{Aug. 2025 - Dec. 2025}
+        \resumeItemListStart
+          \resumeItem{Designed production Dynatrace dashboards (DQL) to visualize traffic, latency, and error trends across my team's services, reducing issue triage time by $\sim$30\%}
+          \resumeItem{Supported Barcode API/Service migration to RKE2 via GitHub Actions/Harness pipelines and secret management, and audited 30+ unused secrets across GitHub/Rancher/Artifactory, improving deployment reliability by $\sim$20\%}
+        \resumeItemListEnd
+
+    \resumeSubheading
+      {London Computer Systems}{Loveland, OH}
+      {Software QA Co-op}{Jan. 2025 - May 2025}
+      \resumeItemListStart
+        \resumeItem{Wrote a RESTful API in C\# to automate QA tasks and built SignalR-based real-time test workflows, reducing manual test effort by 5 hrs/week}
+        \resumeItem{Collaborated with developers to test and validate 5+ new features monthly across platforms}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Verisimil: AI-Driven NPC System} $|$ \emph{Unity 6, C\#}}{Aug. 2026 - Present}
+          \resumeItemListStart
+            \resumeItem{Building a modular Unity LLM integration layer with pluggable cloud (Claude API) and local (LM Studio, Ollama) clients via UnityWebRequest}
+            \resumeItem{Implementing a long-term NPC memory system on a local Qdrant vector database, using a multi-tenant collection for per-character recall, shared lore, and town-wide ``gossip'' via 1024-dim embeddings}
+            \resumeItem{Authoring a data-driven character framework for five villagers with structured JSON personalities, backstories, and relationships, and prototyped the RAG memory pipeline in Python notebooks}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming \& Frameworks}{: C\#, C++, Python, Java, SQL, HTML/CSS/JS, .NET, Spring Boot, NumPy, Pandas} \\
+     \textbf{Cloud \& Infrastructure}{: Azure, Databricks, Terraform, Spark, Delta Lake, Kafka/Event Hubs, Kubernetes, Docker, Helm, Harness, GitHub Actions, GitLab, OAuth2/OIDC, Secrets Management} \\
+     \textbf{APIs \& Testing}{: Postman, WireMock, Insomnia, JSON, REST APIs, Dynatrace, Bruno}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
